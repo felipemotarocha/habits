@@ -56,8 +56,8 @@
 
 ### Implementation for User Story 1
 
-- [ ] T016 [US1] Create signup form component in `components/signup-form.tsx` (email, password, name fields using shadcn/ui Form, Input, Button; calls `authClient.signUp.email()`; handles errors; redirects on success)
-- [ ] T017 [US1] Create signup page in `app/(auth)/signup/page.tsx` (renders SignupForm, link to login)
+- [x] T016 [US1] Create signup form component in `components/signup-form.tsx` (email, password, name fields using shadcn/ui Form, Input, Button; calls `authClient.signUp.email()`; handles errors; redirects on success)
+- [x] T017 [US1] Create signup page in `app/(auth)/signup/page.tsx` (renders SignupForm, link to login)
 
 **Checkpoint**: User Story 1 — users can create accounts and are authenticated
 
@@ -71,9 +71,9 @@
 
 ### Implementation for User Story 2
 
-- [ ] T018 [US2] Create login form component in `components/login-form.tsx` (email, password fields using shadcn/ui Form, Input, Button; calls `authClient.signIn.email()`; handles errors; redirects on success)
-- [ ] T019 [US2] Create login page in `app/(auth)/login/page.tsx` (renders LoginForm, link to signup)
-- [ ] T020 [US2] Create authenticated layout in `app/(main)/layout.tsx` (server component with auth guard: redirect unauthenticated users to /login; renders a client component `components/user-nav.tsx` for the navigation bar with logout button using `authClient.signOut()`)
+- [x] T018 [US2] Create login form component in `components/login-form.tsx` (email, password fields using shadcn/ui Form, Input, Button; calls `authClient.signIn.email()`; handles errors; redirects on success)
+- [x] T019 [US2] Create login page in `app/(auth)/login/page.tsx` (renders LoginForm, link to signup)
+- [x] T020 [US2] Create authenticated layout in `app/(main)/layout.tsx` (server component with auth guard: redirect unauthenticated users to /login; renders a client component `components/user-nav.tsx` for the navigation bar with logout button using `authClient.signOut()`)
 
 **Checkpoint**: User Story 2 — users can log in, access authenticated pages, and log out
 
@@ -87,14 +87,14 @@
 
 ### Implementation for User Story 3
 
-- [ ] T021 [P] [US3] Create data function `getHabits` in `data/get-habits.ts` (fetches user habits ordered by createdAt asc)
-- [ ] T022 [P] [US3] Create data function `createHabit` in `data/create-habit.ts` (creates habit with name and userId)
-- [ ] T023 [P] [US3] Create data function `deleteHabit` in `data/delete-habit.ts` (deletes habit verifying userId ownership, cascades completions)
-- [ ] T024 [US3] Create server action `createHabit` in `actions/create-habit.ts` (protectedActionClient, Zod schema: name string trim min 1, calls data/create-habit, revalidates path)
-- [ ] T025 [US3] Create server action `deleteHabit` in `actions/delete-habit.ts` (protectedActionClient, Zod schema: habitId string min 1, verifies ownership, calls data/delete-habit, revalidates path)
-- [ ] T026 [US3] Create habit list component in `components/habit-list.tsx` (displays habits with delete button per habit, uses `useAction` for deleteHabit, empty state when no habits)
-- [ ] T027 [US3] Create create-habit form component in `components/create-habit-form.tsx` (shadcn/ui Form, Input, Button; uses `useAction` for createHabit; validation feedback)
-- [ ] T028 [US3] Create main habits page in `app/(main)/page.tsx` (server component; calls getHabits; renders CreateHabitForm and HabitList)
+- [x] T021 [P] [US3] Create data function `getHabits` in `data/get-habits.ts` (fetches user habits ordered by createdAt asc)
+- [x] T022 [P] [US3] Create data function `createHabit` in `data/create-habit.ts` (creates habit with name and userId)
+- [x] T023 [P] [US3] Create data function `deleteHabit` in `data/delete-habit.ts` (deletes habit verifying userId ownership, cascades completions)
+- [x] T024 [US3] Create server action `createHabit` in `actions/create-habit.ts` (protectedActionClient, Zod schema: name string trim min 1, calls data/create-habit, revalidates path)
+- [x] T025 [US3] Create server action `deleteHabit` in `actions/delete-habit.ts` (protectedActionClient, Zod schema: habitId string min 1, verifies ownership, calls data/delete-habit, revalidates path)
+- [x] T026 [US3] Create habit list component in `components/habit-list.tsx` (displays habits with delete button per habit, uses `useAction` for deleteHabit, empty state when no habits)
+- [x] T027 [US3] Create create-habit form component in `components/create-habit-form.tsx` (shadcn/ui Form, Input, Button; uses `useAction` for createHabit; validation feedback)
+- [x] T028 [US3] Create main habits page in `app/(main)/page.tsx` (server component; calls getHabits; renders CreateHabitForm and HabitList)
 
 **Checkpoint**: User Story 3 — users can create, view, and delete habits
 
