@@ -54,3 +54,10 @@ Tecnologias utilizadas:
 
 - **SEMPRE** use o Context7 para buscar documentações
 - **SEMPRE** use o Serena para semantic code retrieval e editing tools
+
+## Active Technologies
+- TypeScript 5.x on Node.js 18+ with React 19 + Next.js 16, Prisma 7, Better Auth, next-safe-action, shadcn/ui, lucide-react, Zod (001-habit-management)
+- SQLite via Prisma 7 ORM (`file:./dev.db`) (001-habit-management)
+
+## Recent Changes
+- 001-habit-management: Added TypeScript 5.x on Node.js 18+ with React 19 + Next.js 16, Prisma 7, Better Auth, next-safe-action, shadcn/ui, lucide-react, Zod
