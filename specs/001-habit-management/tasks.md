@@ -108,12 +108,12 @@
 
 ### Implementation for User Story 4
 
-- [ ] T029 [P] [US4] Create data function `getHabitsWithCompletions` in `data/get-habits-with-completions.ts` (fetches habits with completions filtered by date range)
-- [ ] T030 [P] [US4] Create data function `toggleHabitCompletion` in `data/toggle-habit-completion.ts` (toggle logic: find existing → delete or create; returns completed boolean)
-- [ ] T031 [US4] Create server action `toggleHabitCompletion` in `actions/toggle-habit-completion.ts` (protectedActionClient, Zod schema: habitId + date YYYY-MM-DD, verifies ownership, validates date not future and within current week, calls data function, revalidates path)
-- [ ] T032 [US4] Create day selector component in `components/day-selector.tsx` (displays Mon–Sun for current week using shadcn/ui Tabs or Buttons, highlights today, disables future dates, calls onSelect callback with date string)
-- [ ] T033 [US4] Create weekly tracker component in `components/weekly-tracker.tsx` (renders DaySelector + habit list with shadcn/ui Checkbox per habit per day; uses `useAction` for toggleHabitCompletion; shows completion state from server data)
-- [ ] T034 [US4] Update main page `app/(main)/page.tsx` to integrate WeeklyTracker (pass habits with completions for current week, use date-utils for week boundaries)
+- [x] T029 [P] [US4] Create data function `getHabitsWithCompletions` in `data/get-habits-with-completions.ts` (fetches habits with completions filtered by date range)
+- [x] T030 [P] [US4] Create data function `toggleHabitCompletion` in `data/toggle-habit-completion.ts` (toggle logic: find existing → delete or create; returns completed boolean)
+- [x] T031 [US4] Create server action `toggleHabitCompletion` in `actions/toggle-habit-completion.ts` (protectedActionClient, Zod schema: habitId + date YYYY-MM-DD, verifies ownership, validates date not future and within current week, calls data function, revalidates path)
+- [x] T032 [US4] Create day selector component in `components/day-selector.tsx` (displays Mon–Sun for current week using shadcn/ui Tabs or Buttons, highlights today, disables future dates, calls onSelect callback with date string)
+- [x] T033 [US4] Create weekly tracker component in `components/weekly-tracker.tsx` (renders DaySelector + habit list with shadcn/ui Checkbox per habit per day; uses `useAction` for toggleHabitCompletion; shows completion state from server data)
+- [x] T034 [US4] Update main page `app/(main)/page.tsx` to integrate WeeklyTracker (pass habits with completions for current week, use date-utils for week boundaries)
 
 **Checkpoint**: User Story 4 — users can track daily habit completions with weekly navigation
 
@@ -127,9 +127,9 @@
 
 ### Implementation for User Story 5
 
-- [ ] T035 [US5] Create data function `getDashboardData` in `data/get-dashboard-data.ts` (aggregates completions per day within date range, includes totalHabits count)
-- [ ] T036 [US5] Create dashboard chart component in `components/dashboard-chart.tsx` (displays daily completion metrics using shadcn/ui Card; shows completedCount/totalHabits per day; empty state when no data)
-- [ ] T037 [US5] Create dashboard page in `app/(main)/dashboard/page.tsx` (server component; calls getDashboardData with current week boundaries; renders DashboardChart)
+- [x] T035 [US5] Create data function `getDashboardData` in `data/get-dashboard-data.ts` (aggregates completions per day within date range, includes totalHabits count)
+- [x] T036 [US5] Create dashboard chart component in `components/dashboard-chart.tsx` (displays daily completion metrics using shadcn/ui Card; shows completedCount/totalHabits per day; empty state when no data)
+- [x] T037 [US5] Create dashboard page in `app/(main)/dashboard/page.tsx` (server component; calls getDashboardData with current week boundaries; renders DashboardChart)
 
 **Checkpoint**: User Story 5 — users can view completion metrics on the dashboard
 
@@ -139,11 +139,11 @@
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T038 [P] Add proper empty states across all pages (no habits created, no completions, dashboard with no data)
-- [ ] T039 [P] Add loading states and optimistic updates for toggle and create/delete actions
-- [ ] T040 Verify auth guard redirects unauthenticated users to login from all `(main)` routes
-- [ ] T041 Run ESLint and fix all errors across modified files
-- [ ] T042 Validate full user flow: signup → create habits → track completions → view dashboard → logout → login → verify data persists
+- [x] T038 [P] Add proper empty states across all pages (no habits created, no completions, dashboard with no data)
+- [x] T039 [P] Add loading states and optimistic updates for toggle and create/delete actions
+- [x] T040 Verify auth guard redirects unauthenticated users to login from all `(main)` routes
+- [x] T041 Run ESLint and fix all errors across modified files
+- [x] T042 Validate full user flow: signup → create habits → track completions → view dashboard → logout → login → verify data persists
 
 ---
 

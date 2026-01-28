@@ -5,7 +5,7 @@ import { useAction } from "next-safe-action/hooks"
 import { createHabitAction } from "@/actions/create-habit"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { Plus } from "lucide-react"
+import { Plus, Loader2 } from "lucide-react"
 
 export function CreateHabitForm() {
   const [name, setName] = useState("")
@@ -31,7 +31,11 @@ export function CreateHabitForm() {
         disabled={isExecuting}
       />
       <Button type="submit" disabled={isExecuting || !name.trim()}>
-        <Plus className="mr-2 h-4 w-4" />
+        {isExecuting ? (
+          <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+        ) : (
+          <Plus className="mr-2 h-4 w-4" />
+        )}
         Adicionar
       </Button>
     </form>
